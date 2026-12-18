@@ -1,0 +1,4 @@
+# Ignore new files by default. Review every exception before adding it.
+*
+!/.gitignore
+!/README.md
